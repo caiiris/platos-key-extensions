@@ -1,4 +1,4 @@
-# When does shared knowledge become shared geometry?
+# Relational structure and transfer between language models
 
 Iris Cai, Stanford University
 

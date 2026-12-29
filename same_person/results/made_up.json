@@ -1,5 +1,19 @@
 {
  "people": 550,
+ "fame_thirds": {
+  "most": {
+   "people": 183,
+   "tests": 6464
+  },
+  "middle": {
+   "people": 180,
+   "tests": 4100
+  },
+  "least": {
+   "people": 187,
+   "tests": 2336
+  }
+ },
  "percent": {
   "same person | real": {
    "mean": 87.4,
@@ -37,24 +51,24 @@
    ]
   },
   "same person | real - made up | most famous third": {
-   "mean": 11.5,
+   "mean": 11.8,
    "ci95": [
-    9.1,
-    13.8
+    9.5,
+    14.1
    ]
   },
   "same person | real - made up | middle famous third": {
-   "mean": 0.9,
+   "mean": 0.6,
    "ci95": [
-    -2.5,
-    4.2
+    -2.9,
+    4.0
    ]
   },
   "same person | real - made up | least famous third": {
-   "mean": 0.9,
+   "mean": 0.8,
    "ci95": [
-    -2.5,
-    4.4
+    -2.6,
+    4.2
    ]
   },
   "usual order | share a surname": {

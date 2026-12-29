@@ -10,7 +10,6 @@ who share a first name or a surname, with names written as usual and surname fir
 import json
 import random
 
-import numpy as np
 import torch
 import torch.nn.functional as F
 
@@ -135,10 +134,19 @@ def main():
     everyone = {p for people, _ in found["same person | real"] for p in people}
     table = {k: average(everyone, v) for k, v in found.items()}
     table["same person | real - made up"] = table["same person | real"] - table["same person | made up"]
-    # The same gap for the most, middle and least famous third, by number of Wikipedia links.
-    ranked = sorted(everyone, key=lambda p: -PEOPLE[p]["links"])
-    for name, third in zip(("most", "middle", "least"), np.array_split(ranked, 3)):
-        third, gap = set(third), []
+    # The same gap for the most, middle and least famous third, by number of Wikipedia links. People tied at a cutoff
+    # stay together. Famous people are known by more models, so they are tested in more directions.
+    links = {p: PEOPLE[p]["links"] for p in everyone}
+    ranked = sorted(links.values(), reverse=True)
+    high, low = ranked[len(ranked) // 3], ranked[2 * len(ranked) // 3]
+    thirds = {
+        "most": {p for p, n in links.items() if n > high},
+        "middle": {p for p, n in links.items() if low < n <= high},
+        "least": {p for p, n in links.items() if n <= low},
+    }
+    sizes = {}
+    for name, third in thirds.items():
+        gap = []
         for kind in ("real", "made up"):
             some = []
             for people, values in found[f"same person | {kind}"]:
@@ -146,7 +154,8 @@ def main():
                 some.append(([people[i] for i in keep], [values[i] for i in keep]))
             gap.append(average(everyone, some))
         table[f"same person | real - made up | {name} famous third"] = gap[0] - gap[1]
-    out = dict(people=len(everyone), percent={k: v.summary() for k, v in table.items()})
+        sizes[name] = dict(people=len(third), tests=sum(len(people) for people, _ in some))
+    out = dict(people=len(everyone), fame_thirds=sizes, percent={k: v.summary() for k, v in table.items()})
     RESULTS.mkdir(exist_ok=True)
     (RESULTS / "made_up.json").write_text(json.dumps(out, indent=1) + "\n")
 
