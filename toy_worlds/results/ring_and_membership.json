@@ -1,0 +1,108 @@
+{
+ "parameters": 169280,
+ "opponent_only": 0.5,
+ "models": [
+  {
+   "trained": 1.0,
+   "new_people": 1.0,
+   "new_teams": null,
+   "own": 1.0,
+   "directions": 2.0453387625060513
+  },
+  {
+   "trained": 1.0,
+   "new_people": 1.0,
+   "new_teams": null,
+   "own": 1.0,
+   "directions": 2.2419044143962257
+  },
+  {
+   "trained": 1.0,
+   "new_people": 1.0,
+   "new_teams": null,
+   "own": 1.0,
+   "directions": 2.660420962882972
+  },
+  {
+   "trained": 1.0,
+   "new_people": 1.0,
+   "new_teams": null,
+   "own": 1.0,
+   "directions": 2.9123333143648065
+  }
+ ],
+ "pairs": [
+  {
+   "models": [
+    0,
+    1
+   ],
+   "key": 0.05777529761904765,
+   "ridge": 0.2912574404761905,
+   "variance_explained": 0.03811825468906471,
+   "agreement": -0.08268629765955968,
+   "rotation_fit": 0.06745698765015325,
+   "rotation_fit_shuffled": 0.1631760046423535
+  },
+  {
+   "models": [
+    0,
+    2
+   ],
+   "key": 0.017224702380952306,
+   "ridge": 0.32395833333333324,
+   "variance_explained": 0.07746143984383208,
+   "agreement": -0.15342732134175982,
+   "rotation_fit": 0.13318814057954562,
+   "rotation_fit_shuffled": 0.18137703846125625
+  },
+  {
+   "models": [
+    0,
+    3
+   ],
+   "key": 0.0803571428571429,
+   "ridge": 0.29654017857142856,
+   "variance_explained": 0.11453371677064661,
+   "agreement": 0.07560247239391624,
+   "rotation_fit": 0.23562451463305092,
+   "rotation_fit_shuffled": 0.17742545980806068
+  },
+  {
+   "models": [
+    1,
+    2
+   ],
+   "key": 0.11175595238095237,
+   "ridge": 0.5587425595238095,
+   "variance_explained": 0.37115690074108676,
+   "agreement": 0.3813945412875894,
+   "rotation_fit": 0.43034924379712514,
+   "rotation_fit_shuffled": 0.1823674477690138
+  },
+  {
+   "models": [
+    1,
+    3
+   ],
+   "key": 0.1383928571428571,
+   "ridge": 0.41770833333333335,
+   "variance_explained": 0.1304514308977226,
+   "agreement": -0.10336828946454614,
+   "rotation_fit": 0.1540972022422147,
+   "rotation_fit_shuffled": 0.17840961620495352
+  },
+  {
+   "models": [
+    2,
+    3
+   ],
+   "key": 0.1657738095238095,
+   "ridge": 0.23843005952380958,
+   "variance_explained": 0.24159286878252823,
+   "agreement": 0.08719355510799359,
+   "rotation_fit": 0.28305145307870916,
+   "rotation_fit_shuffled": 0.2053907322872852
+  }
+ ]
+}

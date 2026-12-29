@@ -1,0 +1,109 @@
+{
+ "source": "original run",
+ "parameters": 8691200,
+ "opponent_only": 0.5,
+ "models": [
+  {
+   "trained": 1.0,
+   "new_people": 0.9998421669006348,
+   "new_teams": 0.4840081185102463,
+   "directions": 8.273093706042694
+  },
+  {
+   "trained": 1.0,
+   "new_people": 0.9998421669006348,
+   "new_teams": 0.4521517902612686,
+   "directions": 10.6150973669868
+  },
+  {
+   "trained": 1.0,
+   "new_people": 0.9997936487197876,
+   "new_teams": 0.4912232309579849,
+   "directions": 8.302237242873659
+  },
+  {
+   "trained": 1.0,
+   "new_people": 0.9999217092990875,
+   "new_teams": 0.4952264577150345,
+   "directions": 12.254426982988884
+  },
+  {
+   "trained": 1.0,
+   "new_people": 0.999921441078186,
+   "new_teams": 0.49902354180812836,
+   "directions": 7.718176827044851
+  },
+  {
+   "trained": 1.0,
+   "new_people": 1.0,
+   "new_teams": 0.4680105596780777,
+   "directions": 9.12112548482411
+  },
+  {
+   "trained": 1.0,
+   "new_people": 0.9995591342449188,
+   "new_teams": 0.5276493430137634,
+   "directions": 15.727302185838118
+  },
+  {
+   "trained": 1.0,
+   "new_people": 0.999683141708374,
+   "new_teams": 0.4953538775444031,
+   "directions": 6.876435334089257
+  }
+ ],
+ "pairs": [
+  {
+   "models": [
+    0,
+    1
+   ],
+   "key": 0.5905086163865302,
+   "ridge": 0.9621288382825622,
+   "key_shuffled_teams": 0.004350374894549639,
+   "variance_explained": 0.37401945772422623,
+   "agreement": 0.33763210483547296,
+   "rotation_fit": 0.5140713255082687,
+   "rotation_fit_shuffled": 0.2172599911115747
+  },
+  {
+   "models": [
+    2,
+    3
+   ],
+   "key": 0.598228485453901,
+   "ridge": 0.9802713692824455,
+   "key_shuffled_teams": -0.022066527178142878,
+   "variance_explained": 0.36154665464275976,
+   "agreement": 0.2355471842757335,
+   "rotation_fit": 0.4627298082315597,
+   "rotation_fit_shuffled": 0.2301016577527807
+  },
+  {
+   "models": [
+    4,
+    5
+   ],
+   "key": 0.6261046570220553,
+   "ridge": 0.9677121009412941,
+   "key_shuffled_teams": -0.004904808659873672,
+   "variance_explained": 0.3903392399362031,
+   "agreement": 0.2920263618278076,
+   "rotation_fit": 0.4752249001237604,
+   "rotation_fit_shuffled": 0.2126175482768561
+  },
+  {
+   "models": [
+    6,
+    7
+   ],
+   "key": 0.627435894837808,
+   "ridge": 0.9688606218696476,
+   "key_shuffled_teams": 0.0018404866613508525,
+   "variance_explained": 0.36305498324564445,
+   "agreement": 0.22289657168469518,
+   "rotation_fit": 0.48272427583295935,
+   "rotation_fit_shuffled": 0.24289077810954562
+  }
+ ]
+}

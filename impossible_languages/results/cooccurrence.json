@@ -1,0 +1,14 @@
+{
+ "normal": {
+  "window": 2,
+  "exact_noun": 0.9336584806442261
+ },
+ "sentence": {
+  "window": 10,
+  "exact_noun": 0.8707317113876343
+ },
+ "corpus": {
+  "window": 10,
+  "exact_noun": 0.00512195099145174
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "source": "original run",
+ "parameters": 2248448,
+ "opponent_only": 0.7666667103767395,
+ "models": [
+  {
+   "trained": 1.0,
+   "new_people": 0.9999172687530518,
+   "own": 1.0,
+   "directions": 1.5240259170532227
+  },
+  {
+   "trained": 1.0,
+   "new_people": 1.0,
+   "own": 1.0,
+   "directions": 1.2935049533843994
+  },
+  {
+   "trained": 1.0,
+   "new_people": 1.0,
+   "own": 1.0,
+   "directions": 1.644960641860962
+  }
+ ],
+ "pairs": [
+  {
+   "models": [
+    0,
+    1
+   ],
+   "key": 0.9385637355566211
+  },
+  {
+   "models": [
+    0,
+    2
+   ],
+   "key": 0.9537325244470625
+  },
+  {
+   "models": [
+    1,
+    2
+   ],
+   "key": 0.9863528541136026
+  }
+ ]
+}

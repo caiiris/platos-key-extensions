@@ -1,0 +1,132 @@
+{
+ "people": 608,
+ "directions": 30,
+ "percent": {
+  "same person | lang": {
+   "mean": 69.6,
+   "ci95": [
+    67.8,
+    71.3
+   ]
+  },
+  "both match | lang": {
+   "mean": 64.8,
+   "ci95": [
+    63.1,
+    66.5
+   ]
+  },
+  "language matches | lang": {
+   "mean": 59.3,
+   "ci95": [
+    57.2,
+    61.3
+   ]
+  },
+  "occupation matches | lang": {
+   "mean": 2.3,
+   "ci95": [
+    1.9,
+    2.6
+   ]
+  },
+  "neither matches | lang": {
+   "mean": 2.0,
+   "ci95": [
+    1.7,
+    2.4
+   ]
+  },
+  "own state | lang": {
+   "mean": 72.0,
+   "ci95": [
+    70.2,
+    73.8
+   ]
+  },
+  "same person | job": {
+   "mean": 79.0,
+   "ci95": [
+    77.1,
+    80.9
+   ]
+  },
+  "both match | job": {
+   "mean": 74.3,
+   "ci95": [
+    72.4,
+    76.2
+   ]
+  },
+  "language matches | job": {
+   "mean": 2.3,
+   "ci95": [
+    1.9,
+    2.7
+   ]
+  },
+  "occupation matches | job": {
+   "mean": 71.7,
+   "ci95": [
+    69.8,
+    73.5
+   ]
+  },
+  "neither matches | job": {
+   "mean": 1.9,
+   "ci95": [
+    1.6,
+    2.3
+   ]
+  },
+  "own state | job": {
+   "mean": 80.5,
+   "ci95": [
+    78.7,
+    82.2
+   ]
+  },
+  "same person | retrieval": {
+   "mean": 87.2,
+   "ci95": [
+    85.6,
+    88.9
+   ]
+  },
+  "both match | retrieval": {
+   "mean": 27.4,
+   "ci95": [
+    25.0,
+    29.9
+   ]
+  },
+  "language matches | retrieval": {
+   "mean": 18.0,
+   "ci95": [
+    16.1,
+    20.0
+   ]
+  },
+  "occupation matches | retrieval": {
+   "mean": 19.1,
+   "ci95": [
+    17.2,
+    21.2
+   ]
+  },
+  "neither matches | retrieval": {
+   "mean": 14.9,
+   "ci95": [
+    13.4,
+    16.4
+   ]
+  },
+  "chance | retrieval": {
+   "mean": 17.4,
+   "ci95": [
+    16.2,
+    18.6
+   ]
+  }
+ }
+}

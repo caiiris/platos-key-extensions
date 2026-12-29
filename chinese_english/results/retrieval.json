@@ -1,0 +1,119 @@
+{
+ "entities": 631,
+ "en_to_zh": {
+  "shuffle_all": {
+   "mean": 0.093,
+   "ci95": [
+    0.079,
+    0.106
+   ]
+  },
+  "shuffle_relation": {
+   "mean": 0.15,
+   "ci95": [
+    0.128,
+    0.172
+   ]
+  },
+  "key_shared_answers": {
+   "mean": 0.403,
+   "ci95": [
+    0.365,
+    0.441
+   ]
+  },
+  "shuffle_answer": {
+   "mean": 0.178,
+   "ci95": [
+    0.153,
+    0.203
+   ]
+  },
+  "random_rotation": {
+   "mean": 0.104,
+   "ci95": [
+    0.089,
+    0.12
+   ]
+  },
+  "key": {
+   "mean": 0.415,
+   "ci95": [
+    0.377,
+    0.453
+   ]
+  },
+  "chance": {
+   "mean": 0.103,
+   "ci95": [
+    0.093,
+    0.113
+   ]
+  },
+  "gain_from_matching_the_entity": {
+   "mean": 0.225,
+   "ci95": [
+    0.192,
+    0.259
+   ]
+  }
+ },
+ "zh_to_en": {
+  "shuffle_all": {
+   "mean": 0.102,
+   "ci95": [
+    0.088,
+    0.116
+   ]
+  },
+  "shuffle_relation": {
+   "mean": 0.158,
+   "ci95": [
+    0.137,
+    0.181
+   ]
+  },
+  "key_shared_answers": {
+   "mean": 0.472,
+   "ci95": [
+    0.431,
+    0.512
+   ]
+  },
+  "shuffle_answer": {
+   "mean": 0.19,
+   "ci95": [
+    0.165,
+    0.216
+   ]
+  },
+  "random_rotation": {
+   "mean": 0.097,
+   "ci95": [
+    0.081,
+    0.113
+   ]
+  },
+  "key": {
+   "mean": 0.477,
+   "ci95": [
+    0.437,
+    0.517
+   ]
+  },
+  "chance": {
+   "mean": 0.103,
+   "ci95": [
+    0.093,
+    0.113
+   ]
+  },
+  "gain_from_matching_the_entity": {
+   "mean": 0.282,
+   "ci95": [
+    0.246,
+    0.319
+   ]
+  }
+ }
+}

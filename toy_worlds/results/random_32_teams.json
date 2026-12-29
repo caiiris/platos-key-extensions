@@ -1,0 +1,134 @@
+{
+ "source": "original run",
+ "parameters": 168896,
+ "opponent_only": 0.5,
+ "models": [
+  {
+   "trained": 1.0,
+   "new_people": 0.9999185800552368,
+   "new_teams": 0.4885255992412567,
+   "directions": 6.312706571505786
+  },
+  {
+   "trained": 1.0,
+   "new_people": 1.0,
+   "new_teams": 0.46980154514312744,
+   "directions": 6.990026795787537
+  },
+  {
+   "trained": 1.0,
+   "new_people": 0.999800443649292,
+   "new_teams": 0.4941001683473587,
+   "directions": 5.575844731246053
+  },
+  {
+   "trained": 1.0,
+   "new_people": 1.0,
+   "new_teams": 0.5024637430906296,
+   "directions": 6.157286360361863
+  },
+  {
+   "trained": 1.0,
+   "new_people": 0.999760776758194,
+   "new_teams": 0.5137325376272202,
+   "directions": 7.1340606134911395
+  },
+  {
+   "trained": 1.0,
+   "new_people": 0.9996414482593536,
+   "new_teams": 0.45414285361766815,
+   "directions": 5.899660743321725
+  },
+  {
+   "trained": 1.0,
+   "new_people": 0.9991768598556519,
+   "new_teams": 0.5081596374511719,
+   "directions": 5.91233230924929
+  },
+  {
+   "trained": 1.0,
+   "new_people": 0.9996472299098969,
+   "new_teams": 0.49153196811676025,
+   "directions": 5.531836264184405
+  },
+  {
+   "trained": 1.0,
+   "new_people": 0.9991603195667267,
+   "new_teams": 0.5356870740652084,
+   "directions": 4.945684420696914
+  },
+  {
+   "trained": 1.0,
+   "new_people": 1.0,
+   "new_teams": 0.5007313787937164,
+   "directions": 5.871665351001418
+  }
+ ],
+ "pairs": [
+  {
+   "models": [
+    0,
+    1
+   ],
+   "key": 0.548649315369528,
+   "ridge": 0.9002249893825907,
+   "key_shuffled_teams": 0.009505430982081694,
+   "variance_explained": 0.3976436938999705,
+   "agreement": 0.2730796312577321,
+   "rotation_fit": 0.5148231183823535,
+   "rotation_fit_shuffled": 0.22898262793757337
+  },
+  {
+   "models": [
+    2,
+    3
+   ],
+   "key": 0.46744584858113714,
+   "ridge": 0.7400720239801575,
+   "key_shuffled_teams": -0.04001994832740581,
+   "variance_explained": 0.28311367918216934,
+   "agreement": 0.3759785496950422,
+   "rotation_fit": 0.4018370997628437,
+   "rotation_fit_shuffled": 0.23632953724766798
+  },
+  {
+   "models": [
+    4,
+    5
+   ],
+   "key": 0.4324533213045131,
+   "ridge": 0.8099469709394036,
+   "key_shuffled_teams": 0.030727252871705323,
+   "variance_explained": 0.3023863106260443,
+   "agreement": 0.18304066825193585,
+   "rotation_fit": 0.4415696931772915,
+   "rotation_fit_shuffled": 0.252605328544465
+  },
+  {
+   "models": [
+    6,
+    7
+   ],
+   "key": 0.3524926796515022,
+   "ridge": 0.6624216648203969,
+   "key_shuffled_teams": 0.025828126760212417,
+   "variance_explained": 0.20935431410489874,
+   "agreement": 0.2491610464350128,
+   "rotation_fit": 0.40461980358177785,
+   "rotation_fit_shuffled": 0.2256022361030641
+  },
+  {
+   "models": [
+    8,
+    9
+   ],
+   "key": 0.4774226590874763,
+   "ridge": 0.7310539337622235,
+   "key_shuffled_teams": 0.026112083758704344,
+   "variance_explained": 0.28798261685718834,
+   "agreement": 0.36470169993568446,
+   "rotation_fit": 0.4944488931625289,
+   "rotation_fit_shuffled": 0.23668616422274993
+  }
+ ]
+}

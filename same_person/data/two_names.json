@@ -1,0 +1,2202 @@
+{
+"Q687": {
+"name": "Molière",
+"birth": "Jean-Baptiste Poquelin",
+"links": 227,
+"sex": "Q6581097",
+"langs": [
+"French"
+],
+"jobs": [
+"actor",
+"writer"
+]
+},
+"Q502": {
+"name": "Stendhal",
+"birth": "Marie-Henri Beyle",
+"links": 136,
+"sex": "Q6581097",
+"langs": [
+"French"
+],
+"jobs": [
+"writer"
+]
+},
+"Q4724": {
+"name": "Le Corbusier",
+"birth": "Charles-Édouard Jeanneret-Gris",
+"links": 200,
+"sex": "Q6581097",
+"langs": [
+"French"
+],
+"jobs": [
+"architect",
+"painter",
+"writer"
+]
+},
+"Q9068": {
+"name": "Voltaire",
+"birth": "François-Marie Arouet",
+"links": 259,
+"sex": "Q6581097",
+"langs": [
+"French"
+],
+"jobs": [
+"philosopher",
+"writer"
+]
+},
+"Q32439": {
+"name": "Stéphane Audran",
+"birth": "Colette Suzanne Jeannine Dacheville",
+"links": 47,
+"sex": "Q6581072",
+"langs": [
+"French"
+],
+"jobs": [
+"actor"
+]
+},
+"Q3816": {
+"name": "George Sand",
+"birth": "Amantine Aurore Lucile Dupin",
+"links": 139,
+"sex": "Q6581072",
+"langs": [
+"French"
+],
+"jobs": [
+"composer",
+"journalist",
+"writer"
+]
+},
+"Q51552": {
+"name": "Roman Polanski",
+"birth": "Raymond Thierry Liebling",
+"links": 112,
+"sex": "Q6581097",
+"langs": [
+"French",
+"Polish"
+],
+"jobs": [
+"actor",
+"director",
+"writer"
+]
+},
+"Q40116": {
+"name": "Nadar",
+"birth": "Gaspard-Félix Tournachon",
+"links": 65,
+"sex": "Q6581097",
+"langs": [
+"French"
+],
+"jobs": [
+"journalist",
+"writer"
+]
+},
+"Q52927": {
+"name": "Charles XIV John of Sweden",
+"birth": "Jean Bernadotte",
+"links": 80,
+"sex": "Q6581097",
+"langs": [
+"French"
+],
+"jobs": [
+"politician"
+]
+},
+"Q334983": {
+"name": "Jules Romains",
+"birth": "Louis Henri Jean Farigoule",
+"links": 47,
+"sex": "Q6581097",
+"langs": [
+"French"
+],
+"jobs": [
+"writer"
+]
+},
+"Q240643": {
+"name": "Allan Kardec",
+"birth": "Hyppolite Léon Denizard Rivail",
+"links": 55,
+"sex": "Q6581097",
+"langs": [
+"French"
+],
+"jobs": [
+"philosopher",
+"writer"
+]
+},
+"Q275003": {
+"name": "Alain",
+"birth": "Émile Chartier",
+"links": 49,
+"sex": "Q6581097",
+"langs": [
+"French"
+],
+"jobs": [
+"journalist",
+"philosopher",
+"writer"
+]
+},
+"Q270337": {
+"name": "Savitri Devi",
+"birth": "Maximine Julia Portaz",
+"links": 44,
+"sex": "Q6581072",
+"langs": [
+"French"
+],
+"jobs": [
+"writer"
+]
+},
+"Q323470": {
+"name": "RedOne",
+"birth": "Nadir Khayat",
+"links": 44,
+"sex": "Q6581097",
+"langs": [
+"English",
+"French",
+"Spanish",
+"Swedish"
+],
+"jobs": [
+"actor",
+"composer",
+"singer"
+]
+},
+"Q260006": {
+"name": "Madame d'Aulnoy",
+"birth": "Marie-Catherine Le Jumel de Barneville",
+"links": 41,
+"sex": "Q6581072",
+"langs": [
+"French"
+],
+"jobs": [
+"writer"
+]
+},
+"Q123080": {
+"name": "Blaise Cendrars",
+"birth": "Frédéric Louis Sauser",
+"links": 50,
+"sex": "Q6581097",
+"langs": [
+"French"
+],
+"jobs": [
+"journalist",
+"writer"
+]
+},
+"Q132684": {
+"name": "Saint-John Perse",
+"birth": "Marie René Auguste Alexis Leger",
+"links": 93,
+"sex": "Q6581097",
+"langs": [
+"French"
+],
+"jobs": [
+"writer"
+]
+},
+"Q298051": {
+"name": "Julien Gracq",
+"birth": "Louis Emmanuel Francis Poirier",
+"links": 43,
+"sex": "Q6581097",
+"langs": [
+"French"
+],
+"jobs": [
+"writer"
+]
+},
+"Q302446": {
+"name": "Lolo Ferrari",
+"birth": "Ève Geneviève Aline Valois",
+"links": 42,
+"sex": "Q6581072",
+"langs": [
+"French"
+],
+"jobs": [
+"actor",
+"singer"
+]
+},
+"Q157313": {
+"name": "Assia Djebar",
+"birth": "Fatima-Zohra Imalhayène",
+"links": 63,
+"sex": "Q6581072",
+"langs": [
+"French"
+],
+"jobs": [
+"director",
+"writer"
+]
+},
+"Q306933": {
+"name": "Abbé Pierre",
+"birth": "Marie Joseph Henry Grouès",
+"links": 44,
+"sex": "Q6581097",
+"langs": [
+"French"
+],
+"jobs": [
+"politician"
+]
+},
+"Q317880": {
+"name": "Edgar Morin",
+"birth": "David Salomon Nahoum",
+"links": 43,
+"sex": "Q6581097",
+"langs": [
+"French"
+],
+"jobs": [
+"director",
+"philosopher"
+]
+},
+"Q224029": {
+"name": "André Maurois",
+"birth": "Émile Salomon Wilhelm Herzog",
+"links": 77,
+"sex": "Q6581097",
+"langs": [
+"French"
+],
+"jobs": [
+"philosopher",
+"writer"
+]
+},
+"Q1124": {
+"name": "Bill Clinton",
+"birth": "William Jefferson Blythe",
+"links": 225,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"politician",
+"writer"
+]
+},
+"Q9582": {
+"name": "Gerald Ford",
+"birth": "Leslie Lynch King",
+"links": 175,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"politician"
+]
+},
+"Q392": {
+"name": "Bob Dylan",
+"birth": "Robert Allen Zimmerman",
+"links": 186,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"composer",
+"director",
+"painter",
+"singer",
+"writer"
+]
+},
+"Q30628": {
+"name": "Tera Patrick",
+"birth": "Linda Ann Hopkins",
+"links": 55,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor"
+]
+},
+"Q2709": {
+"name": "Sasha Grey",
+"birth": "Marina Ann Hantzis",
+"links": 63,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"singer",
+"writer"
+]
+},
+"Q2808": {
+"name": "Elton John",
+"birth": "Reginald Kenneth Dwight",
+"links": 119,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"composer",
+"singer"
+]
+},
+"Q38875": {
+"name": "Yasiin Bey",
+"birth": "Dante Terrell Smith",
+"links": 44,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"singer"
+]
+},
+"Q44567": {
+"name": "Triple H",
+"birth": "Paul Michael Levesque",
+"links": 59,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor"
+]
+},
+"Q40531": {
+"name": "John Wayne",
+"birth": "Marion Robert Morrison",
+"links": 122,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"director",
+"writer"
+]
+},
+"Q4042": {
+"name": "CeeLo Green",
+"birth": "Thomas DeCarlo Callaway",
+"links": 58,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"composer",
+"singer"
+]
+},
+"Q40475": {
+"name": "Joan Crawford",
+"birth": "Lucille Fay LeSueur",
+"links": 105,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor"
+]
+},
+"Q37150": {
+"name": "Lana Del Rey",
+"birth": "Elizabeth Woolridge Grant",
+"links": 162,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"singer"
+]
+},
+"Q31549": {
+"name": "Brent Corrigan",
+"birth": "Sean Paul Lockhart",
+"links": 41,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"director"
+]
+},
+"Q51537": {
+"name": "Mike Nichols",
+"birth": "Michael Igor Peschkowsky",
+"links": 62,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"director"
+]
+},
+"Q52447": {
+"name": "RZA",
+"birth": "Robert Fitzgerald Diggs",
+"links": 48,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"composer",
+"director",
+"writer"
+]
+},
+"Q83410": {
+"name": "Cary Grant",
+"birth": "Archibald Alec Leach",
+"links": 100,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"writer"
+]
+},
+"Q158707": {
+"name": "Pat Nixon",
+"birth": "Thelma Catherine Ryan",
+"links": 61,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"politician"
+]
+},
+"Q167498": {
+"name": "Meg Ryan",
+"birth": "Margaret Mary Emily Hyra",
+"links": 76,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor"
+]
+},
+"Q229139": {
+"name": "Peggy Lee",
+"birth": "Norma Deloris Egstrom",
+"links": 54,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"composer",
+"singer"
+]
+},
+"Q44354": {
+"name": "Kane",
+"birth": "Glenn Thomas Jacobs",
+"links": 48,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"politician"
+]
+},
+"Q129668": {
+"name": "2 Chainz",
+"birth": "Tauheed Epps",
+"links": 42,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor"
+]
+},
+"Q104109": {
+"name": "Mary Pickford",
+"birth": "Gladys Louise Smith",
+"links": 102,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"director",
+"writer"
+]
+},
+"Q94002": {
+"name": "Barbara Stanwyck",
+"birth": "Ruby Catherine Stevens",
+"links": 86,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"writer"
+]
+},
+"Q171905": {
+"name": "Jamie Foxx",
+"birth": "Eric Marlon Bishop",
+"links": 83,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"director",
+"singer",
+"writer"
+]
+},
+"Q104358": {
+"name": "Billie Holiday",
+"birth": "Eleanora Fagan",
+"links": 92,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"composer",
+"singer"
+]
+},
+"Q180710": {
+"name": "Anna Nicole Smith",
+"birth": "Vickie Lynn Hogan",
+"links": 71,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"director"
+]
+},
+"Q184572": {
+"name": "Martin Sheen",
+"birth": "Ramon Antonio Gerardo Estevez",
+"links": 73,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"director"
+]
+},
+"Q52440": {
+"name": "LL Cool J",
+"birth": "James Todd Smith",
+"links": 49,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"singer"
+]
+},
+"Q162389": {
+"name": "Tony Curtis",
+"birth": "Bernard Schwartz",
+"links": 82,
+"sex": "Q6581097",
+"langs": [
+"English",
+"Hungarian"
+],
+"jobs": [
+"actor",
+"painter",
+"writer"
+]
+},
+"Q184378": {
+"name": "Rock Hudson",
+"birth": "Roy Harold Scherer",
+"links": 69,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor"
+]
+},
+"Q185122": {
+"name": "Carmen Electra",
+"birth": "Tara Leigh Patrick",
+"links": 63,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"singer"
+]
+},
+"Q186327": {
+"name": "Marilyn Manson",
+"birth": "Brian Hugh Warner",
+"links": 96,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"composer",
+"singer"
+]
+},
+"Q186329": {
+"name": "Mika",
+"birth": "Michael Holbrook Penniman",
+"links": 60,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"composer",
+"singer"
+]
+},
+"Q84232": {
+"name": "Veronica Lake",
+"birth": "Constance Frances Marie Ockelman",
+"links": 55,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor"
+]
+},
+"Q62766": {
+"name": "Jay-Z",
+"birth": "Shawn Corey Carter",
+"links": 88,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"composer"
+]
+},
+"Q62558": {
+"name": "Cyd Charisse",
+"birth": "Tula Ellice Finklea",
+"links": 60,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor"
+]
+},
+"Q229442": {
+"name": "Twiggy",
+"birth": "Lesley Hornby",
+"links": 54,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"singer"
+]
+},
+"Q219782": {
+"name": "Dusty Springfield",
+"birth": "Mary Isobel Catherine Bernadette O'Brien",
+"links": 50,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"singer"
+]
+},
+"Q222134": {
+"name": "Ted Kaczynski",
+"birth": "Theodore Kerhen",
+"links": 82,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"mathematician",
+"philosopher",
+"writer"
+]
+},
+"Q181774": {
+"name": "Ray Milland",
+"birth": "Alfred Reginald Jones",
+"links": 56,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"director"
+]
+},
+"Q131545": {
+"name": "Harry Houdini",
+"birth": "Erik Weisz",
+"links": 97,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"director",
+"philosopher"
+]
+},
+"Q131685": {
+"name": "Criss Angel",
+"birth": "Christopher Nicholas Sarantakos",
+"links": 42,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"philosopher"
+]
+},
+"Q131333": {
+"name": "George Eliot",
+"birth": "Mary Anne Evans",
+"links": 140,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"journalist",
+"philosopher",
+"writer"
+]
+},
+"Q159436": {
+"name": "Jesse Jane",
+"birth": "Cynthia Ann Howell",
+"links": 45,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"journalist"
+]
+},
+"Q160009": {
+"name": "Pink",
+"birth": "Alecia Beth Moore",
+"links": 91,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"composer",
+"singer"
+]
+},
+"Q189895": {
+"name": "Jennifer Jones",
+"birth": "Phylis Lee Isley",
+"links": 66,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor"
+]
+},
+"Q191966": {
+"name": "Gene Wilder",
+"birth": "Jerome Silberman",
+"links": 101,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"director",
+"singer",
+"writer"
+]
+},
+"Q189936": {
+"name": "The Game",
+"birth": "Jayceon Terrell Taylor",
+"links": 53,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor"
+]
+},
+"Q248837": {
+"name": "Susan Hayward",
+"birth": "Edythe Marrenner",
+"links": 62,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor"
+]
+},
+"Q202285": {
+"name": "Buffalo Bill",
+"birth": "William Frederick Cody",
+"links": 55,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"writer"
+]
+},
+"Q223875": {
+"name": "Erykah Badu",
+"birth": "Erica Abi Wright",
+"links": 51,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"composer",
+"singer",
+"writer"
+]
+},
+"Q259507": {
+"name": "bell hooks",
+"birth": "Gloria Jean Watkins",
+"links": 64,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"philosopher",
+"writer"
+]
+},
+"Q256531": {
+"name": "Iman",
+"birth": "Zara Maxamed Cabdulmajiid",
+"links": 55,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor"
+]
+},
+"Q182665": {
+"name": "Iggy Pop",
+"birth": "James Newell Osterberg",
+"links": 73,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"composer",
+"singer"
+]
+},
+"Q258064": {
+"name": "Dee Wallace",
+"birth": "Deanna Bowers",
+"links": 40,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"writer"
+]
+},
+"Q231730": {
+"name": "Sasha Alexander",
+"birth": "Suzana S. Drobnjaković",
+"links": 46,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor"
+]
+},
+"Q260794": {
+"name": "Sunny Leone",
+"birth": "Karenjit Kaur Vohra",
+"links": 72,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"director"
+]
+},
+"Q232109": {
+"name": "Mary Astor",
+"birth": "Lucile Vasconcellos Langhanke",
+"links": 64,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"writer"
+]
+},
+"Q206939": {
+"name": "Elvis Costello",
+"birth": "Declan Patrick Aloysius McManus",
+"links": 56,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"composer",
+"singer"
+]
+},
+"Q232356": {
+"name": "Tanya Roberts",
+"birth": "Victoria Leigh Blum",
+"links": 49,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor"
+]
+},
+"Q213430": {
+"name": "Larry King",
+"birth": "Lawrence Harvey Zeiger",
+"links": 85,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"journalist",
+"writer"
+]
+},
+"Q204299": {
+"name": "Frances McDormand",
+"birth": "Cynthia Ann Smith",
+"links": 84,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor"
+]
+},
+"Q193426": {
+"name": "Nancy Reagan",
+"birth": "Anne Frances Robbins",
+"links": 107,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"politician"
+]
+},
+"Q240253": {
+"name": "Theodore Sturgeon",
+"birth": "Edward Hamilton Waldo",
+"links": 43,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"journalist",
+"writer"
+]
+},
+"Q244214": {
+"name": "Dita Von Teese",
+"birth": "Heather Renée Sweet",
+"links": 55,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor"
+]
+},
+"Q193710": {
+"name": "Ne-Yo",
+"birth": "Shaffer Chimere Smith",
+"links": 56,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"singer"
+]
+},
+"Q193676": {
+"name": "Ludacris",
+"birth": "Christopher Brian Bridges",
+"links": 55,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"composer"
+]
+},
+"Q203219": {
+"name": "Boris Karloff",
+"birth": "William Henry Pratt",
+"links": 58,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor"
+]
+},
+"Q215219": {
+"name": "JoJo",
+"birth": "Joanna Noëlle Blagden Levesque",
+"links": 49,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"composer",
+"singer"
+]
+},
+"Q295107": {
+"name": "Mr. T",
+"birth": "Laurence Tureaud",
+"links": 50,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor"
+]
+},
+"Q229477": {
+"name": "Bo Derek",
+"birth": "Mary Cathleen Collins",
+"links": 49,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor"
+]
+},
+"Q229716": {
+"name": "Lulu",
+"birth": "Marie McDonald McLaughlin Lawrie",
+"links": 50,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"singer"
+]
+},
+"Q211144": {
+"name": "Ellen Burstyn",
+"birth": "Edna Rae Gillooly",
+"links": 73,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor"
+]
+},
+"Q272031": {
+"name": "Jack White",
+"birth": "John Anthony Gillis",
+"links": 51,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"composer",
+"singer"
+]
+},
+"Q311526": {
+"name": "Saki",
+"birth": "Hector Hugh Munro",
+"links": 51,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"journalist",
+"writer"
+]
+},
+"Q233118": {
+"name": "Traci Lords",
+"birth": "Nora Louise Kuzma",
+"links": 47,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"director",
+"singer"
+]
+},
+"Q298694": {
+"name": "Method Man",
+"birth": "Clifford Smith",
+"links": 45,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor"
+]
+},
+"Q311754": {
+"name": "Jason Alexander",
+"birth": "Jay Scott Greenspan",
+"links": 59,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"director",
+"singer"
+]
+},
+"Q233240": {
+"name": "Stormy Daniels",
+"birth": "Stephanie Gregory",
+"links": 58,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"director"
+]
+},
+"Q312264": {
+"name": "Captain Beefheart",
+"birth": "Don Glen Vliet",
+"links": 45,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"composer",
+"painter",
+"singer",
+"writer"
+]
+},
+"Q312559": {
+"name": "Bill Wyman",
+"birth": "William George Perks",
+"links": 42,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"composer"
+]
+},
+"Q235364": {
+"name": "Cassandra Clare",
+"birth": "Judith Rumelt",
+"links": 50,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"journalist",
+"writer"
+]
+},
+"Q309941": {
+"name": "Ice-T",
+"birth": "Tracy Lauren Marrow",
+"links": 49,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"composer",
+"director",
+"singer"
+]
+},
+"Q232863": {
+"name": "June Allyson",
+"birth": "Eleanor Geisman",
+"links": 51,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"singer"
+]
+},
+"Q297831": {
+"name": "Rick Ross",
+"birth": "William Leonard Roberts",
+"links": 45,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"composer"
+]
+},
+"Q329700": {
+"name": "Burt Young",
+"birth": "Gerald Tommaso DeLouise",
+"links": 43,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"painter",
+"writer"
+]
+},
+"Q313302": {
+"name": "Henry Wilson",
+"birth": "Jeremiah Jones Colbath",
+"links": 56,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"journalist",
+"politician",
+"writer"
+]
+},
+"Q310052": {
+"name": "Joe Strummer",
+"birth": "John Graham Mellor",
+"links": 45,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor"
+]
+},
+"Q334288": {
+"name": "Jello Biafra",
+"birth": "Eric Reed Boucher",
+"links": 41,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"journalist",
+"politician",
+"singer"
+]
+},
+"Q310357": {
+"name": "Coolio",
+"birth": "Artis Leon Ivey",
+"links": 63,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor"
+]
+},
+"Q311267": {
+"name": "Bobby Darin",
+"birth": "Walden Robert Cassotto",
+"links": 48,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"singer"
+]
+},
+"Q331728": {
+"name": "Larry the Cable Guy",
+"birth": "Daniel Lawrence Whitney",
+"links": 58,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"singer",
+"writer"
+]
+},
+"Q310394": {
+"name": "Alan Alda",
+"birth": "Alphonso Joseph D'Abruzzo",
+"links": 68,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"director",
+"writer"
+]
+},
+"Q332032": {
+"name": "Alice Cooper",
+"birth": "Vincent Damon Furnier",
+"links": 83,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"composer",
+"singer"
+]
+},
+"Q346411": {
+"name": "Michael Landon",
+"birth": "Eugene Maurice Orowitz",
+"links": 41,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"director",
+"singer"
+]
+},
+"Q286570": {
+"name": "Tia Carrere",
+"birth": "Althea Rae Duhinio Janairo",
+"links": 51,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"singer"
+]
+},
+"Q354508": {
+"name": "Sun Ra",
+"birth": "Herman Blount",
+"links": 42,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"composer",
+"conductor",
+"philosopher",
+"writer"
+]
+},
+"Q357786": {
+"name": "Divine",
+"birth": "Harris Glenn Milstead",
+"links": 44,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"singer"
+]
+},
+"Q436386": {
+"name": "Rodney Dangerfield",
+"birth": "Jacob Cohen",
+"links": 50,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"writer"
+]
+},
+"Q344793": {
+"name": "George Burns",
+"birth": "Nathan Birnbaum",
+"links": 55,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"singer",
+"writer"
+]
+},
+"Q295923": {
+"name": "MC Hammer",
+"birth": "Stanley Kirk Burrell",
+"links": 40,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"singer"
+]
+},
+"Q466683": {
+"name": "Chyna",
+"birth": "Joan Marie Laurer",
+"links": 43,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor"
+]
+},
+"Q489643": {
+"name": "Gotye",
+"birth": "Wouter André De Backer",
+"links": 44,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"composer",
+"singer"
+]
+},
+"Q614774": {
+"name": "Maggie Q",
+"birth": "Margaret Denise Quigley",
+"links": 55,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor"
+]
+},
+"Q495560": {
+"name": "Shyla Stylez",
+"birth": "Amanda Jean Hardy",
+"links": 46,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor"
+]
+},
+"Q714845": {
+"name": "The Edge",
+"birth": "David Howell Evans",
+"links": 47,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"composer",
+"singer"
+]
+},
+"Q834621": {
+"name": "Bono",
+"birth": "Paul David Hewson",
+"links": 92,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"singer"
+]
+},
+"Q1112005": {
+"name": "Queen Latifah",
+"birth": "Dana Elaine Owens",
+"links": 68,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"singer"
+]
+},
+"Q1139993": {
+"name": "Bray Wyatt",
+"birth": "Windham Lawrence Rotunda",
+"links": 43,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor"
+]
+},
+"Q1393997": {
+"name": "Becky G",
+"birth": "Rebbeca Marie Gomez",
+"links": 50,
+"sex": "Q6581072",
+"langs": [
+"English",
+"Spanish"
+],
+"jobs": [
+"actor",
+"singer"
+]
+},
+"Q2353846": {
+"name": "Sister Nivedita",
+"birth": "Margaret Elizabeth Noble",
+"links": 45,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"writer"
+]
+},
+"Q2938630": {
+"name": "Redfoo",
+"birth": "Stephen Kendal Gordy",
+"links": 49,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"composer",
+"singer",
+"tennis"
+]
+},
+"Q6109517": {
+"name": "Leo XIV",
+"birth": "Robert Francis Prevost",
+"links": 177,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"mathematician"
+]
+},
+"Q13605596": {
+"name": "Travis Scott",
+"birth": "Jacques Bermon Webster",
+"links": 58,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"composer",
+"director",
+"singer",
+"writer"
+]
+},
+"Q15306031": {
+"name": "Awkwafina",
+"birth": "Nora Lum",
+"links": 58,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"singer"
+]
+},
+"Q16232225": {
+"name": "Lizzo",
+"birth": "Melissa Viviane Jefferson",
+"links": 49,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"singer"
+]
+},
+"Q19872361": {
+"name": "Jo Cox",
+"birth": "Helen Joanne Leadbeater",
+"links": 46,
+"sex": "Q6581072",
+"langs": [
+"English"
+],
+"jobs": [
+"politician"
+]
+},
+"Q62591281": {
+"name": "Lil Nas X",
+"birth": "Montero Lamar Hill",
+"links": 55,
+"sex": "Q6581097",
+"langs": [
+"English"
+],
+"jobs": [
+"actor",
+"singer"
+]
+},
+"Q7335": {
+"name": "Miep Gies",
+"birth": "Hermine Santrouschitz",
+"links": 43,
+"sex": "Q6581072",
+"langs": [
+"German"
+],
+"jobs": [
+"writer"
+]
+},
+"Q2494": {
+"name": "Benedict XVI",
+"birth": "Joseph Aloisius Ratzinger",
+"links": 200,
+"sex": "Q6581097",
+"langs": [
+"German"
+],
+"jobs": [
+"philosopher"
+]
+},
+"Q44972": {
+"name": "Peter Altenberg",
+"birth": "Richard Engländer",
+"links": 49,
+"sex": "Q6581097",
+"langs": [
+"German"
+],
+"jobs": [
+"writer"
+]
+},
+"Q2514": {
+"name": "Willy Brandt",
+"birth": "Herbert Ernst Karl Frahm",
+"links": 124,
+"sex": "Q6581097",
+"langs": [
+"German"
+],
+"jobs": [
+"journalist",
+"politician"
+]
+},
+"Q57393": {
+"name": "Anna Seghers",
+"birth": "Netti Reiling",
+"links": 61,
+"sex": "Q6581072",
+"langs": [
+"German"
+],
+"jobs": [
+"writer"
+]
+},
+"Q76725": {
+"name": "Max Stirner",
+"birth": "Johann Caspar Schmidt",
+"links": 93,
+"sex": "Q6581097",
+"langs": [
+"German"
+],
+"jobs": [
+"journalist",
+"philosopher",
+"writer"
+]
+},
+"Q78469": {
+"name": "Romy Schneider",
+"birth": "Rosemarie Magdalena Albach",
+"links": 71,
+"sex": "Q6581072",
+"langs": [
+"German"
+],
+"jobs": [
+"actor"
+]
+},
+"Q77143": {
+"name": "Thomas Anders",
+"birth": "Bernd Weidung",
+"links": 46,
+"sex": "Q6581097",
+"langs": [
+"German"
+],
+"jobs": [
+"singer"
+]
+},
+"Q113581": {
+"name": "Conchita Wurst",
+"birth": "Thomas Neuwirth",
+"links": 83,
+"sex": "Q6581097",
+"langs": [
+"German"
+],
+"jobs": [
+"singer"
+]
+},
+"Q153996": {
+"name": "Nena",
+"birth": "Gabriele Susanne Kerner",
+"links": 50,
+"sex": "Q6581072",
+"langs": [
+"German"
+],
+"jobs": [
+"actor",
+"composer",
+"singer"
+]
+},
+"Q106057": {
+"name": "Yves Montand",
+"birth": "Ivo Livi",
+"links": 74,
+"sex": "Q6581097",
+"langs": [
+"Italian"
+],
+"jobs": [
+"actor",
+"singer"
+]
+},
+"Q221074": {
+"name": "Bud Spencer",
+"birth": "Carlo Pedersoli",
+"links": 74,
+"sex": "Q6581097",
+"langs": [
+"Italian"
+],
+"jobs": [
+"actor",
+"composer",
+"director",
+"politician",
+"singer",
+"writer"
+]
+},
+"Q243430": {
+"name": "Terence Hill",
+"birth": "Mario Girotti",
+"links": 63,
+"sex": "Q6581097",
+"langs": [
+"Italian"
+],
+"jobs": [
+"actor",
+"director"
+]
+},
+"Q34189": {
+"name": "Pablo Neruda",
+"birth": "Ricardo Eliécer Neftalí Reyes Basoalto",
+"links": 168,
+"sex": "Q6581097",
+"langs": [
+"Spanish"
+],
+"jobs": [
+"politician",
+"writer"
+]
+},
+"Q231266": {
+"name": "Salomé",
+"birth": "María Rosa Marco Poquet",
+"links": 41,
+"sex": "Q6581072",
+"langs": [
+"Spanish"
+],
+"jobs": [
+"singer"
+]
+},
+"Q450675": {
+"name": "Pope Francis",
+"birth": "Jorge Mario Bergoglio",
+"links": 240,
+"sex": "Q6581097",
+"langs": [
+"Spanish"
+],
+"jobs": [
+"actor",
+"philosopher",
+"politician",
+"writer"
+]
+},
+"Q294181": {
+"name": "Comte de Lautréamont",
+"birth": "Isidore Lucien Ducasse",
+"links": 59,
+"sex": "Q6581097",
+"langs": [
+"Spanish"
+],
+"jobs": [
+"writer"
+]
+},
+"Q144439": {
+"name": "Bolesław Prus",
+"birth": "Aleksander Głowacki",
+"links": 63,
+"sex": "Q6581097",
+"langs": [
+"Polish"
+],
+"jobs": [
+"journalist",
+"philosopher",
+"writer"
+]
+},
+"Q989": {
+"name": "John Paul",
+"birth": "Karol Józef Wojtyła",
+"links": 210,
+"sex": "Q6581097",
+"langs": [
+"Polish"
+],
+"jobs": [
+"philosopher",
+"politician",
+"writer"
+]
+},
+"Q383541": {
+"name": "Basshunter",
+"birth": "Jonas Erik Altberg",
+"links": 222,
+"sex": "Q6581097",
+"langs": [
+"Swedish"
+],
+"jobs": [
+"composer",
+"singer"
+]
+},
+"Q51491": {
+"name": "Michael Curtiz",
+"birth": "Kaminer Manó",
+"links": 53,
+"sex": "Q6581097",
+"langs": [
+"Hungarian"
+],
+"jobs": [
+"actor",
+"director"
+]
+},
+"Q152524": {
+"name": "Robert Capa",
+"birth": "Friedmann Endre Ernő",
+"links": 65,
+"sex": "Q6581097",
+"langs": [
+"Hungarian"
+],
+"jobs": [
+"journalist",
+"writer"
+]
+},
+"Q29339": {
+"name": "Maniche",
+"birth": "Nuno Ricardo de Oliveira Ribeiro",
+"links": 43,
+"sex": "Q6581097",
+"langs": [
+"Portuguese"
+],
+"jobs": [
+"footballer"
+]
+},
+"Q47526": {
+"name": "Zico",
+"birth": "Arthur Antunes Coimbra",
+"links": 76,
+"sex": "Q6581097",
+"langs": [
+"Portuguese"
+],
+"jobs": [
+"footballer"
+]
+},
+"Q12897": {
+"name": "Pelé",
+"birth": "Edson Arantes do Nascimento",
+"links": 184,
+"sex": "Q6581097",
+"langs": [
+"Portuguese"
+],
+"jobs": [
+"actor",
+"composer",
+"footballer",
+"politician"
+]
+},
+"Q218165": {
+"name": "Pauleta",
+"birth": "Pedro Miguel Carreiro Resendes",
+"links": 48,
+"sex": "Q6581097",
+"langs": [
+"Portuguese"
+],
+"jobs": [
+"footballer"
+]
+},
+"Q482947": {
+"name": "Nani",
+"birth": "Luís Carlos Almeida da Cunha",
+"links": 74,
+"sex": "Q6581097",
+"langs": [
+"Portuguese"
+],
+"jobs": [
+"footballer"
+]
+}
+}

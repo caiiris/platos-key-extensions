@@ -1,0 +1,10 @@
+torch>=2.2
+transformers>=4.48
+numpy>=1.24
+scipy>=1.11
+matplotlib>=3.8
+nltk>=3.8
+pyarrow>=14
+huggingface_hub>=0.23
+pytest>=8.0
+-e git+https://github.com/HazyResearch/platos-key@63d7a210085e812b3787649b6773bb67dc847ed8#egg=platos-key
